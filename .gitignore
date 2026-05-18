@@ -1,0 +1,8 @@
+*.class
+# Archivos de IDE
+.idea/
+*.iml
+.vscode/
+# Directorios de compilación
+bin/
+out/
